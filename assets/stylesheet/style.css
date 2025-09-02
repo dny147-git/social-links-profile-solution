@@ -1,0 +1,72 @@
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background-color: var(--grey-900);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Inter, sans-serif;
+}
+.card {
+  width: 350px;
+  background-color: var(--grey-800);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 35px;
+  border-radius: 16px;
+  text-align: center; /* căn giữa chữ */
+}
+.card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 100%;
+  margin-top: 20px;
+}
+.card .name {
+  margin-top: 40px;
+  color: var(--white);
+  font-weight: 700;
+  font-size: 24px;
+}
+.card .location {
+  font-size: 14px;
+  color: var(--green);
+  font-weight: 600;
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+.card .description {
+  font-size: 14px;
+  color: var(--white);
+  margin-bottom: 25px;
+}
+button {
+  width: 100%;
+  background-color: var(--grey-700);
+  padding: 14px 0;
+  font-size: 14px;
+  color: white;
+  font-weight: 600;
+  outline: none;
+  border: none;
+  margin: 6px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+button:hover {
+  background-color: var(--green);
+  color: black;
+}
